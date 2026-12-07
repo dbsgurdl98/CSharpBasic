@@ -1,0 +1,16 @@
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\bin\Debug\net10.0\CsharpBasic.exe
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\bin\Debug\net10.0\CsharpBasic.deps.json
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\bin\Debug\net10.0\CsharpBasic.runtimeconfig.json
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\bin\Debug\net10.0\CsharpBasic.runtimeconfig.dev.json
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\bin\Debug\net10.0\CsharpBasic.dll
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\bin\Debug\net10.0\CsharpBasic.pdb
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBasic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBasic.AssemblyInfoInputs.cache
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBasic.AssemblyInfo.cs
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBasic.csproj.CoreCompileInputs.cache
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBasic.dll
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\refint\CsharpBasic.dll
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBasic.pdb
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBasic.genruntimeconfig.cache
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\ref\CsharpBasic.dll
+C:\Users\EZEN\Desktop\ProjectUnity\CsharpBasic\CsharpBasic\obj\Debug\net10.0\CsharpBa.6A4602F2.Up2Date

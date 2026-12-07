@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EZEN\\Desktop\\ProjectUnity\\CsharpBasic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DC6FD6E-E592-4A85-BE07-5EE2A5E1B8B3}|CsharpBasic\\CsharpBasic.csproj|c:\\users\\ezen\\desktop\\projectunity\\csharpbasic\\csharpbasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DC6FD6E-E592-4A85-BE07-5EE2A5E1B8B3}|CsharpBasic\\CsharpBasic.csproj|solutionrelative:csharpbasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EZEN\\Desktop\\ProjectUnity\\CsharpBasic\\CsharpBasic\\Program.cs",
+              "RelativeDocumentMoniker": "CsharpBasic\\Program.cs",
+              "ToolTip": "C:\\Users\\EZEN\\Desktop\\ProjectUnity\\CsharpBasic\\CsharpBasic\\Program.cs*",
+              "RelativeToolTip": "CsharpBasic\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T04:42:26.465Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
