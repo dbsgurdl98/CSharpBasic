@@ -53,3 +53,5 @@ dkms.conf
 
 # debug information files
 *.dwo
+.vs/CsharpBasic.slnx/FileContentIndex/0bb176f7-ff86-4ff2-aa9d-0da8bb82be3c.vsidx
+.vs/CsharpBasic.slnx/FileContentIndex/e77674c0-8dcb-48c0-85ac-6a2fb70db0d2.vsidx
